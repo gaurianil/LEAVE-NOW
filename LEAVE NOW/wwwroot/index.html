@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Leave Now Predictor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: 'Segoe UI';
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+button {
+    background: #0078D4;
+    color: white;
+    border: none;
+}
+
+.result {
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>🚦 Leave Now Predictor</h2>
+
+<input id="source" placeholder="Source">
+<input id="destination" placeholder="Destination">
+<input id="arrival" type="datetime-local">
+
+<button onclick="calculate()">Calculate</button>
+
+<div class="result" id="result"></div>
+</div>
+
+<script>
+async function calculate() {
+    const res = await fetch('/api/leave', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({
+            source: document.getElementById("source").value,
+            destination: document.getElementById("destination").value,
+            arrivalTime: document.getElementById("arrival").value
+        })
+    });
+
+    const data = await res.json();
+
+    document.getElementById("result").innerHTML =
+        `🚗 ${data.travelTimeMinutes} mins <br>
+         ⏰ Leave: ${new Date(data.recommendedDeparture).toLocaleTimeString()} <br>
+         📢 ${data.status}`;
+}
+</script>
+
+</body>
+</html>

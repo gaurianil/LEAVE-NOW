@@ -1,0 +1,6 @@
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\LeaveNowPredictor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\LeaveNowPredictor.AssemblyInfoInputs.cache
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\LeaveNowPredictor.AssemblyInfo.cs
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\LeaveNowPredictor.csproj.CoreCompileInputs.cache
+C:\Users\x2869804\OneDrive - H&R BLOCK LTD\Desktop\LEAVE NOW\obj\Debug\net8.0\LeaveNowPredictor.MvcApplicationPartsAssemblyInfo.cache
